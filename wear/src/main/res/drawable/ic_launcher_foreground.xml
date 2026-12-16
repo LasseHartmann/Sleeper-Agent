@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle circular matrix ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,18a36,36 0 1,0 0,72a36,36 0 1,0 0,-72"
+        android:strokeWidth="1.5"
+        android:strokeColor="#2B2B2E" />
+
+    <!-- Left dot-matrix pause bar -->
+    <path android:fillColor="#F5F5F5" android:pathData="M43,38m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path android:fillColor="#F5F5F5" android:pathData="M43,48.6m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path android:fillColor="#F5F5F5" android:pathData="M43,59.4m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path android:fillColor="#F5F5F5" android:pathData="M43,70m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+
+    <!-- Right dot-matrix pause bar -->
+    <path android:fillColor="#F5F5F5" android:pathData="M61,38m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path android:fillColor="#F5F5F5" android:pathData="M61,48.6m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path android:fillColor="#F5F5F5" android:pathData="M61,59.4m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path android:fillColor="#F5F5F5" android:pathData="M61,70m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+
+    <!-- Nothing Red active dot -->
+    <path android:fillColor="#D71921" android:pathData="M74,34m-4.2,0a4.2,4.2 0,1 1,8.4 0a4.2,4.2 0,1 1,-8.4 0" />
+</vector>

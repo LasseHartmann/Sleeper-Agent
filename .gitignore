@@ -1,0 +1,42 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Java & Kotlin class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+.kotlin/
+build/
+
+# Local configuration (SDK path & signing secrets)
+local.properties
+
+# Keystores and signing certificates (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+key.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db

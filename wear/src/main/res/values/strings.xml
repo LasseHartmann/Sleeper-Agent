@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sleeper Agent</string>
+    <string name="status_armed">ARMED</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="action_arm">ARM</string>
+    <string name="action_disarm">DISARM</string>
+    <string name="action_test_pause">TEST PAUSE</string>
+    <string name="rationale_title">ACTIVITY ACCESS</string>
+    <string name="rationale_body">Needed to detect when you fall asleep via Health Services. All data stays strictly on your watch and phone.</string>
+    <string name="rationale_continue">ALLOW</string>
+    <string name="rationale_cancel">NOT NOW</string>
+    <string name="rationale_settings">OPEN SETTINGS</string>
+    <string name="feedback_sent">PAUSE SENT</string>
+    <string name="feedback_no_phone">NO PHONE LINKED</string>
+    <string name="feedback_failed">SEND FAILED</string>
+    <string name="feedback_unsupported">SLEEP STATE UNSUPPORTED</string>
+    <string name="feedback_arm_failed">COULD NOT ARM</string>
+    <string name="feedback_permission_needed">PERMISSION REQUIRED</string>
+</resources>

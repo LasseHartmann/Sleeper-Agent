@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sleeper Agent</string>
+    <string name="app_title_upper">SLEEPER AGENT</string>
+    <string name="app_subtitle">WEAR OS SLEEP-TO-PAUSE</string>
+    <string name="status_label">MONITORING</string>
+    <string name="status_armed">ARMED</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_armed_desc">Listening for sleep state from your watch. Media pauses automatically once asleep.</string>
+    <string name="status_standby_desc">Open Sleeper Agent on your watch and tap ARM before bed.</string>
+    <string name="tile_wear_link">WEAR LINK</string>
+    <string name="link_linked">LINKED</string>
+    <string name="link_offline">OFFLINE</string>
+    <string name="link_checking">CHECKING</string>
+    <string name="link_no_device">No watch connected</string>
+    <string name="link_tap_refresh">Tap to refresh</string>
+    <string name="tile_last_trigger">LAST TRIGGER</string>
+    <string name="trigger_never_time">--:--</string>
+    <string name="trigger_never_meta">No triggers yet</string>
+    <string name="trigger_source_sleep">SLEEP</string>
+    <string name="trigger_source_test">TEST</string>
+    <string name="tile_background">BACKGROUND DELIVERY</string>
+    <string name="battery_desc">To pause playback while the screen is off, allow unrestricted background activity. On Xiaomi HyperOS: set Battery saver to No restrictions and enable Autostart.</string>
+    <string name="action_battery_settings">BATTERY SETTINGS</string>
+    <string name="footer_privacy">ON-DEVICE ONLY</string>
+</resources>
